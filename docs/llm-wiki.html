@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Karpathy 的 LLM Wiki 模式</title><style>:root{--bg:#fff;--ink:#17233f;--line:#c9d6ee;--mark:#ffe36e;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#111a2e;--ink:#e8eefc;--line:#33446b;--mark:#6b5a00;color-scheme:dark}}
+body{margin:0 auto;max-width:44rem;padding:2rem 1.2rem;background:var(--bg);color:var(--ink);font:17px/1.8 "Noto Sans TC",system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px}h1{line-height:1.35}
+h2{font-size:1.2rem;margin-top:2rem;background:linear-gradient(transparent 60%,var(--mark) 60%);display:inline-block}
+.card{display:block;border:1px solid var(--line);border-top:6px solid var(--line);padding:0 1.2rem;margin:1rem 0;text-decoration:none}
+.card:hover,.card:focus-visible{border-top-color:var(--mark)}small{opacity:.75}code{border:1px solid var(--line);padding:0 .3em}</style><body><a href="index.html">回到所有筆記</a><h1>Karpathy 的 LLM Wiki 模式</h1><small>方法｜更新 2026-12-29</small><h2>這是什麼</h2>
+<p>分三層：原始資料（只讀）、由 AI 維護的 wiki、規定做法的 schema 檔（如 <a href="agents-md.html">用 AGENTS.md 幫 AI 寫工作守則</a>）。</p>
+<h2>怎麼做</h2>
+<ol>
+<li><strong>Ingest</strong>：丟入新資料，AI 摘要並更新相關頁面</li>
+<li><strong>Query</strong>：向 wiki 提問，好答案可以存回成新頁</li>
+<li><strong>Lint</strong>：定期檢查矛盾、過時與孤立頁面</li>
+</ol>
+<h2>注意事項</h2>
+<ul>
+<li>AI 摘要可能出錯，重要內容要回原始來源核對</li>
+<li>本站是簡化版：保留 raw、content、schema 三層</li>
+</ul><p><small>資料來源：<a href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f">https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f</a></small></p></body></html>

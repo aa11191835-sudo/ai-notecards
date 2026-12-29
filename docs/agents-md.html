@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>用 AGENTS.md 幫 AI 寫工作守則</title><style>:root{--bg:#fff;--ink:#17233f;--line:#c9d6ee;--mark:#ffe36e;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#111a2e;--ink:#e8eefc;--line:#33446b;--mark:#6b5a00;color-scheme:dark}}
+body{margin:0 auto;max-width:44rem;padding:2rem 1.2rem;background:var(--bg);color:var(--ink);font:17px/1.8 "Noto Sans TC",system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px}h1{line-height:1.35}
+h2{font-size:1.2rem;margin-top:2rem;background:linear-gradient(transparent 60%,var(--mark) 60%);display:inline-block}
+.card{display:block;border:1px solid var(--line);border-top:6px solid var(--line);padding:0 1.2rem;margin:1rem 0;text-decoration:none}
+.card:hover,.card:focus-visible{border-top-color:var(--mark)}small{opacity:.75}code{border:1px solid var(--line);padding:0 .3em}</style><body><a href="index.html">回到所有筆記</a><h1>用 AGENTS.md 幫 AI 寫工作守則</h1><small>工具｜更新 2026-12-29</small><h2>這是什麼</h2>
+<p>放在專案根目錄的說明檔，告訴 AI 專案結構、規則與流程。Codex 常用 <code>AGENTS.md</code>，Claude Code 用 <code>CLAUDE.md</code>。</p>
+<h2>怎麼做</h2>
+<ol>
+<li>寫下專案目標與資料夾用途</li>
+<li>寫下固定流程，例如「新增頁面」有哪幾步</li>
+<li>寫下禁止事項</li>
+<li>在 <code>CLAUDE.md</code> 寫一行 <code>@AGENTS.md</code>，兩邊共用同一份規則</li>
+</ol>
+<h2>注意事項</h2>
+<ul>
+<li>規則要具體、可檢查，「寫好一點」沒有用</li>
+<li>AI 做錯一次，就把那條規則補進去</li>
+<li>相關：<a href="llm-wiki.html">Karpathy 的 LLM Wiki 模式</a></li>
+</ul><p><small>資料來源：<a href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f">https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f</a></small></p></body></html>
