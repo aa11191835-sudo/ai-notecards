@@ -1,6 +1,6 @@
 # AI 實戰筆記卡
 
-網站：https://<你的帳號>.github.io/ai-notecards/
+網站：[https://11191835-sudo.github.io/ai-notecards/](https://aa11191835-sudo.github.io/ai-notecards/)
 
 ## 作業說明
 - **目標**：用同一套規則，快速把 AI 工具與案例做成網頁筆記
